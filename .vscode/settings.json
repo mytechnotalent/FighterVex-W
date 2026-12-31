@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "*.asm": "x86asm",
+        "*.inc": "x86asm"
+    },
+    "[x86asm]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false,
+        "editor.formatOnSave": false,
+        "editor.wordWrap": "off",
+        "editor.quickSuggestions": {
+            "other": "off",
+            "comments": "off",
+            "strings": "off"
+        },
+        "editor.suggestOnTriggerCharacters": false,
+        "editor.wordBasedSuggestions": "off"
+    }
+}

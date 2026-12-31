@@ -1,0 +1,17 @@
+# Build output
+build/
+FighterVex.exe
+*.o
+*.obj
+
+# Large game data (ships in the release download, not in git)
+wads/*.wad
+wads/*.dbs
+wads/*.backup*
+wads/*.autosave*
+
+# Editor / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
