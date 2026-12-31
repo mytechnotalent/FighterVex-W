@@ -1,0 +1,23 @@
+// FighterVex icon and version details. The name GLFW_ICON gives the window its icon.
+GLFW_ICON ICON "assets/icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "FighterVex"
+            VALUE "FileVersion", "0.1"
+            VALUE "LegalCopyright", "Copyright (c) 2026 Kevin Thomas"
+            VALUE "ProductName", "FighterVex"
+            VALUE "ProductVersion", "0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 0x04B0
+    END
+END
